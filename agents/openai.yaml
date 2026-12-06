@@ -1,0 +1,4 @@
+interface:
+  display_name: "结构化思考教练"
+  short_description: "借助多元模型，在对话中把思考画清楚，也把零散材料整理成可用表达"
+  default_prompt: "请用 $structured-thinking-coach 陪我想清楚这个问题，或把我的材料整理成可直接使用的表达。"
